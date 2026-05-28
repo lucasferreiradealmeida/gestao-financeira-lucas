@@ -15,6 +15,8 @@ Para acompanhar a disciplina, você precisará das seguintes ferramentas:
 Este repositório está organizado da seguinte forma:
 - **`aulas/`**: Contém os resumos teóricos e conceitos abordados em cada encontro.
 - **`praticas/`**: Contém o código das atividades práticas desenvolvidas (nosso App de Tarefas).
+- **`praticas/gestao-financeira/`**: Contém o aplicativo mobile de gestão financeira.
+- **`praticas/gestao-financeira-api/`**: Contém a API usada pelo aplicativo de gestão financeira.
 
 ## 🚀 Fluxo de Trabalho Acadêmico
 As atividades seguem um fluxo de trabalho profissional baseado no modelo [GitFlow](https://www.atlassian.com/br/git/tutorials/comparing-workflows/gitflow-workflow).
@@ -39,11 +41,12 @@ Para cada nova funcionalidade do nosso App, siga este fluxo:
 ```bash
 git checkout -b feature/praticaXX
 ```
-3. Rode o Projeto: Acesse a pasta correspondente, instale as dependências e inicie o Expo:
+3. Rode o Projeto: Instale as dependências na raiz do repositório e inicie API + app:
 ```bash
 npm install
-npx expo start
+npm run dev
 ```
+Também é possível rodar partes separadas com `npm run api` ou `npm run android`.
 4. Desenvolva e Teste: Escreva o código solicitado na prática e teste no seu celular usando o Expo Go.
 5. Salve e Envie (Commit & Push):
 ```bash
