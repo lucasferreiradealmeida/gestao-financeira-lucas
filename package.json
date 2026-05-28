@@ -1,0 +1,20 @@
+{
+  "name": "atividade1-segundo-bimestre",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "praticas/gestao-financeira",
+    "praticas/gestao-financeira-api"
+  ],
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "concurrently -k -n API,APP -c green,cyan \"npm run dev --workspace gestao-financeira-api\" \"wait-on http://localhost:3000 && npm run android --workspace gestao-financeira\"",
+    "api": "npm run dev --workspace gestao-financeira-api",
+    "android": "wait-on http://localhost:3000 && npm run android --workspace gestao-financeira",
+    "postman:api": "npm run dev --workspace gestao-financeira-api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "wait-on": "^8.0.4"
+  }
+}

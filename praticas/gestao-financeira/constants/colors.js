@@ -1,0 +1,18 @@
+export const colors = {
+  primary: "#37BF81",
+  primaryContrast: "#FFFFFF",
+  inactive: "#B1B1B1",
+  background: "#F5F5F5",
+  surface: "#FFFFFF",
+  border: "#E2E2E2",
+  categoryIncome: "#DE9AC3",
+  categoryFood: "#DEA17B",
+  categoryHouse: "#E6E088",
+  categoryEducation: "#AB8FBE",
+  categoryTravel: "#82C9DE",
+  primaryText: "#666666",
+  secondaryText: "#8A8A8A",
+  positiveText: "#37BF81",
+  negativesText: "#DA5567",
+  warning: "#F4A62A",
+};

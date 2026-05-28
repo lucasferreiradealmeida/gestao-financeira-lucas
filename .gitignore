@@ -1,0 +1,5 @@
+node_modules/
+.expo/
+dist/
+praticas/gestao-financeira-api/data/
+npm-debug.*
